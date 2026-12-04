@@ -1,0 +1,51 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lg: 1.25rem; --text-xl: 1.5rem;
+  --text-display: clamp(2.5rem, 1.94rem + 2.29vw, 4rem);
+  --text-section: clamp(2rem, 1.63rem + 1.52vw, 3rem);
+  --text-title: clamp(1.5rem, 1.31rem + 0.76vw, 2rem);
+  --text-quote: clamp(1.375rem, 1.23rem + 0.57vw, 1.75rem);
+  --text-quote-s: clamp(1.25rem, 1.05rem + 0.55vw, 1.5rem);
+  --text-lead: clamp(1.0625rem, 1rem + 0.2vw, 1.125rem);
+  --text-wordmark: 1.1875rem; --logo-h: 24px; --logo-h-dar: 20px;
+  --tracking-display: -0.045em; --tracking-section: -0.04em; --tracking-title: -0.025em; --tracking-wordmark: -0.04em;
+  --leading-display: 1.04; --leading-section: 1.06; --leading-title: 1.2;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); --yay: cubic-bezier(0.34, 1.5, 0.6, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1280px; --gutter: 16px; --gap-columns: 32px; --pad-panel: 64px; --bento: 16px; --ray-g: 72px;
+  --nav-h: 72px; --control-h: 48px; --tap: 44px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* Ajans.Start platformu, aydınlık tema (taslak.css :root[data-tema="acik"]) ve a3 sayfası */
+  --page: #e9ecf2; --frame: #f3f5f9; --panel: #fbfcfe; --card: #edf2ff;
+  --line: rgba(16, 24, 44, 0.08); --line2: rgba(16, 24, 44, 0.14); --cline: rgba(29, 85, 219, 0.14);
+  --ink: #0c0f16; --ink2: #434a5c; --ink3: #596175;
+  --blue: #2563f0; --blue-hi: #1d55db; --tint: rgba(37, 99, 240, 0.09); --tint-2: rgba(37, 99, 240, 0.15); --tint-line: rgba(37, 99, 240, 0.3);
+  --aura-1: rgba(47, 107, 255, 0.09); --aura-2: rgba(79, 210, 255, 0.08); --aura-0: rgba(47, 107, 255, 0);
+  --highlight: rgba(255, 255, 255, 0.9);
+  --kart-golge: inset 0 0 0 1px var(--line), 0 1px 2px rgba(16, 24, 44, 0.03), 0 18px 40px -30px rgba(16, 24, 44, 0.3);
+
+  /* Işıltı kartı (.glow): iki temada da koyu, platformla aynı katmanlar */
+  --g-ink: #f5f7fc; --g-ink2: #d3dbef; --g-ink3: #b6c1dc; --g-hi: #a9c4ff; --g-sky: #cfe0ff;
+  --g-line: rgba(255, 255, 255, 0.14); --g-line2: rgba(255, 255, 255, 0.24); --g-cam: rgba(255, 255, 255, 0.12); --g-hover: rgba(255, 255, 255, 0.09);
+  --g-zemin: radial-gradient(85% 75% at 82% 112%, rgba(79, 210, 255, 0.5) 0%, rgba(47, 107, 255, 0.55) 24%, rgba(18, 54, 150, 0.45) 46%, rgba(5, 10, 30, 0) 74%), radial-gradient(55% 45% at 8% 0%, rgba(47, 107, 255, 0.16), rgba(0, 0, 0, 0) 60%), linear-gradient(180deg, #05070d 0%, #06142e 62%, #0c2a8c 100%);
+  --g-cizgi: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0) 0 24px, rgba(190, 215, 255, 0.08) 24px 29px, rgba(255, 255, 255, 0) 29px 50px);
+  --g-golge: inset 0 0 0 1px rgba(255, 255, 255, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 26px 60px -36px rgba(20, 60, 190, 0.7);
+
+  /* Düğmeler: platformun beyaz düğmesi (.beyaz-dug) ve mavi eşi */
+  --dug-beyaz: rgba(255, 255, 255, 0.94); --dug-beyaz-yazi: #0a0c12;
+  --dug-daire: radial-gradient(120% 120% at 32% 18%, #7ea6ff, #2f6bff 58%, #1d4fd0);
+  --dug-mavi: linear-gradient(160deg, #10308f 0%, #0a1f5c 55%, #06142e 100%);
+  --dug-golge: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 14px 30px -14px rgba(0, 0, 0, 0.6);
+  --dug-mavi-golge: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 14px 30px -16px rgba(6, 20, 46, 0.7);
+  --isaret-halka: 0 0 0 1.5px rgba(255, 255, 255, 0.72);
+  --daire-golge: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 4px 10px -3px rgba(47, 107, 255, 0.7);
+  --on-blue: #fcfdff;
+
+  --maske: #000;
+  --shade-50: rgba(0, 0, 0, 0.5); --scrim-gece: rgba(5, 7, 13, 0.72);
+  --color-paper: var(--page); --color-ink: var(--ink); --color-muted: var(--ink3); --color-accent: var(--blue); --color-accent-ink: var(--on-blue); --color-focus: var(--blue);
+  --font-display: "Figtree", ui-sans-serif, system-ui, sans-serif; --font-body: "Figtree", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body);
+  --r-frame: 36px; --r-panel: 26px; --r-card: 22px; --r-in: 16px; --radius-pill: 999px; --rule-hair: 1px;
+}
